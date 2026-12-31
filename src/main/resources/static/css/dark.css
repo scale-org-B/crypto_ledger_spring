@@ -1,0 +1,357 @@
+body {
+	max-width: 1080px;
+	margin: auto;
+	background: #000000; 
+    font-family: 'Lato', helvetica, arial, sans-serif; 
+    font-size: 16px; 
+    color: rgb(228, 228, 228);
+}
+h1 {
+	text-align: center;
+}
+table {
+	margin-left: auto;
+	margin-right: auto;
+	width: 100%;
+	display: table;
+}
+tr {
+	height: 48px;
+	background-color: rgba(255, 255, 255, 0.05);
+}
+th {
+	border-bottom: 1px solid #ced7dd;
+	border-top: 1px solid #ced7dd;
+}
+td {
+	padding: 16px;
+	display: table-cell;
+	text-align: center;
+	border-bottom: 1px solid #ced7dd;
+}
+.in-line {
+	display: inline-block;
+}
+.center {
+	text-align: center;
+}
+.center-small {
+	position: relative;
+  	margin-top:-4px;
+  	margin-bottom:-2px;
+	text-align: center;
+}
+.center-cell {
+	margin: auto;
+	text-align: center;
+}
+.float-right {
+	text-align: right;
+}
+.float-left {
+	text-align: left;
+}
+.input {
+	width: 100%;
+}
+.card-item {
+	width: 80%;
+	height: 5%;
+	margin: auto;
+	text-align: center;
+	transition: 0.2s;
+	box-shadow: 2 2 2 2 rgb(188, 188, 188);
+	background-color: rgba(212, 212, 212, 0.1);
+	border-radius: 8px;
+}
+.card-item:hover {
+    box-shadow: 0 0 12px 0 rgb(228, 228, 228);
+}
+.logo-img {
+	width: 32px;
+	height: 32px;
+}
+.red {
+	color: red;
+}
+.green {
+	color: green;
+}
+.narrow {
+	width: 50px;
+}
+.blue-bg {
+	background-color: rgba(150, 212, 212, 0.2);
+}
+.label {
+	text-align: left;
+	width: 10vw;
+}
+.comment {
+	font-weight: bold;
+}
+.link-light {
+	text-decoration: none;
+    color: rgb(228, 228, 228);
+}
+.link-light:hover {
+  	text-decoration: underline;
+}
+.banner-div {
+	width: 60%; 
+	margin: auto; 
+	text-align: center;
+}
+.banner {
+    box-shadow: 0 0 0 0 rgb(87, 114, 187);
+    transition: 0.2s;
+    border-radius: 8px;
+    margin-top: 64px;
+    margin-bottom: 24px;
+}
+.banner:hover {
+    box-shadow: 0 0 12px 0 rgb(137, 181, 248);
+}
+.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgba(212, 212, 212, 0.1);
+}
+.nav_item {
+    float: left;
+}
+.nav_login {
+    float: right;
+}
+.nav_link {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+.nav_link:hover {
+	color: #F4F4F4;
+    background-color: #111;
+}
+#loss {
+    color: red;
+}
+#gain {
+    color: chartreuse;
+}
+.buy-form {
+	padding-top: 16px;
+	width: 60%;
+	margin: auto;
+}
+.buy-row {
+	display: flex;
+	justify-content: space-between;
+    align-items: center;
+}
+.buy-row input,.buy-btn {
+	width: 33%;
+	font-size: 1.2rem;
+	border-radius: 8px;
+	border: 2px solid white;
+	color: rgb(87, 114, 187);
+}
+.index-container {
+	padding: 5%;
+	margin: auto;
+	text-align: center;
+}
+.index-container p{
+	margin: 24px; 
+	text-align: center; 
+	font-size: 1.2rem;
+}
+.index-container button{
+	width: 50%;
+	padding: 8px;
+	margin: 12px;
+	font-size: 1.1rem;
+	border-radius: 8px;
+	border: 2px solid rgb(8, 97, 201);
+	color: white;
+	background-color: rgb(8, 97, 201);
+	transition: 0.2s;
+}
+.index-container button:hover {
+	cursor:pointer;
+    background-color: rgba(8, 97, 201, .5);
+}
+.donations {
+	width: 60%; 
+	height: 100%; 
+	margin: auto; 
+	text-align: center;
+}
+.donations tr {
+	background-color: #000000;
+}
+.donations a {
+	font-size: .8rem;
+}
+.login-block {
+	padding: 24px;
+	width: 50%;
+	margin: auto;
+}
+.login-block div {	
+	margin: 12px;
+	width: 100%;
+}
+.login-block label {
+	font-size: 1.2rem;
+}
+.login-block input {
+	width: 96%;
+	padding: 8px;
+	font-size: 1.1rem;
+	border-radius: 8px;
+	border: 2px solid white;
+}
+.login-block .btn {
+	text-align: center;
+	width: 100%;
+	margin-top: 8px;
+	padding: 8px;
+	font-size: 1.1rem;
+	border-radius: 8px;
+	border: 2px solid rgb(8, 97, 201);
+	color: white;
+	background-color: rgb(8, 97, 201);
+	transition: 0.2s;
+}
+.login-block .red-btn {
+	text-align: center;
+	width: 100%;
+	margin-top: 8px;
+	padding: 8px;
+	font-size: 1.1rem;
+	border-radius: 8px;
+	border: 2px solid rgb(200, 0, 0);
+	color: white;
+	background-color: rgb(200, 0, 0);
+	transition: 0.2s;
+}
+.login-block .btn:hover {
+	cursor:pointer;
+    background-color: rgba(8, 97, 201, .5);
+}
+.login-block .red-btn:hover {
+	cursor:pointer;
+    background-color: rgba(200, 0, 0, .5);
+}
+.text-danger {
+	color: red;
+}
+.header {
+	text-align: center;
+	padding: 12px;
+}
+.sell-btn, .del-btn {
+	background-color: rgba(150, 212, 212, 0.2);
+	border-radius: 2px;
+	border: 1px solid #ced7dd;
+	color: white;
+	padding: 2px 12px;
+}
+.switch-container {
+	width: 100px;
+	margin: auto;
+}
+.switch-container p {
+	text-align: center;
+}
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 100px;
+  height: 24px;
+}
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.05);
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 2px;
+  bottom: 2px;
+  background-color: rgba(255, 255, 255, 0.75);
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+input:checked + .slider {
+  background-color: #2196F3;
+}
+input:focus + .slider {
+  box-shadow: 0 0 1px rgba(255, 255, 255, 0.05);
+}
+input:checked + .slider:before {
+  -webkit-transform: translateX(76px);
+  -ms-transform: translateX(76px);
+  transform: translateX(76px);
+   background-color: white;
+}
+.slider.round {
+  border-radius: 24px;
+}
+.slider.round:before {
+  border-radius: 50%;
+}
+.search-container {
+	border-radius: 2px;
+	padding: 12px;
+}
+.search-row {
+	display: flex;
+	justify-content: space-between;
+    align-items: center;
+}
+.search-container input {
+	width: 80%;
+	font-size: 1.2rem;
+	border-radius: 8px;
+	border: 2px solid white;
+	color: #36454f;
+	padding-left: 12px;
+}
+.search-container .search-btn {
+	width: 18%;
+	font-size: 1.2rem;
+	border-radius: 8px;
+	border: 2px solid white;
+	color: #36454f;
+}
+.api-text {
+	padding: 6px 0px;
+}
+.api-btn {
+	background-color: rgba(150, 212, 212, 0.2);
+	font-size: 1.1rem;
+	border-radius: 2px;
+	border: 1px solid #ced7dd;
+	color: white;
+	padding: 4px 32px;
+}
